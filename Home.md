@@ -1,6 +1,6 @@
 # Available Models
 
-* Task
+* [Task](./Task)
 * Project
 * Area
 * Tag
